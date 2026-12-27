@@ -123,6 +123,7 @@
 - [IPinfo](https://ipinfo.io/) - 查询公网 IP 地址及网络归属信息。
 - [Privacy Guides: VPN Overview](https://www.privacyguides.org/en/basics/vpn-overview/) - 介绍 VPN 的能力、局限及信任边界。
 - [Test IPv6](https://test-ipv6.com/) - 检测 IPv6 网络连通性。
+- [VPNSmith WireGuard Config Checker](https://www.vpnsmith.com/en/tools/wireguard-config-checker) - 在浏览器中检查 WireGuard 配置文件。
 
 ## 参与贡献
 

@@ -123,6 +123,7 @@ Commercial providers appear **alphabetically, not by recommendation or sponsorsh
 - [IPinfo](https://ipinfo.io/) - Public IP address and network information lookup.
 - [Privacy Guides: VPN Overview](https://www.privacyguides.org/en/basics/vpn-overview/) - Explanation of VPN capabilities, limitations, and trust considerations.
 - [Test IPv6](https://test-ipv6.com/) - IPv6 connectivity test.
+- [VPNSmith WireGuard Config Checker](https://www.vpnsmith.com/en/tools/wireguard-config-checker) - Browser-based checks for WireGuard configuration files.
 
 ## Contributing
 
